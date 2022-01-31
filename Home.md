@@ -29,6 +29,7 @@ html(string); // If argument provided, sets element(s) innerHTML to it, else, re
 addClass(string); // Adds given class to the element(s).
 removeClass(string); // Removes given class from the element(s).
 toggleClass(string); // Toggles a class to the element(s).
+hasClass(class); // Returns true if element(s) has given class, else, returns false. As other methods, if it's one element, returns the value, if there are various elements, returns an array with each value.
 on(eventstring, callbackOrSelector, fallbackCallback); // Adds an event listener to the element(s)
 off(eventFunction, callbackOrSelector, fallbackCallback) // Removes an event listener from the element(s).
 ready(callback); // Run callback if ready, if its not, waits for it to be ready.
@@ -40,6 +41,8 @@ add(...elements); // Creates a ElementCollection with given element(s).
 children(); // Returns ElementCollection with element(s) children.
 child(childnumber); // If childnumber is given, returns element child with that number. Else, returns the first element child.
 nodeChild(childnumber); // If childnumber is given, returns node child (including text) with that number. Else, returns the first node child (commonly text content).
+next(); // Returns ElementCollection with the next element (if exists).
+prev(); // Returns ElementCollection with the previous element (if exists).
 first(); // Returns first element on ElementCollection.
 last(); // Returns last element on ElementCollection.
 ```
